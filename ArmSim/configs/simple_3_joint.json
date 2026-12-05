@@ -1,0 +1,199 @@
+{
+  "format": "armsim-robot-v2",
+  "name": "Simple 3-joint arm",
+  "style": "Simple 3-joint",
+  "units": "mm and degrees",
+  "model": "parts",
+  "structure": "custom",
+  "segment_lengths_mm": null,
+  "mount": {
+    "xyz_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rpy_deg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "appearance": {
+    "shape": "box",
+    "joint_style": "housing",
+    "link_color": "#7fb5ff",
+    "joint_color": "#2b2f36",
+    "base_color": "#2b2f36",
+    "thickness_scale": 1.0
+  },
+  "joints": [],
+  "parts": [
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "Base turn",
+        "motion": "twist",
+        "rest_deg": 0.0,
+        "min_deg": -170.0,
+        "max_deg": 170.0,
+        "max_speed_dps": 60.0,
+        "drive": {
+          "motor": "NEMA 17 stepper (42\u00d748 mm)",
+          "torque_nm": 0.5,
+          "rpm": 600,
+          "mass_kg": 0.36,
+          "diameter_mm": 42.0,
+          "length_mm": 48.0,
+          "gearbox": "Cycloidal 19:1 (printed)",
+          "ratio": 19.0,
+          "efficiency": 0.8,
+          "gear_mass_kg": 0.2
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "tube",
+      "name": "Column",
+      "length_mm": 120.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 50.0,
+      "shape": "square",
+      "mass_kg": 0.3
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "Shoulder",
+        "motion": "bend",
+        "rest_deg": 0.0,
+        "min_deg": -100.0,
+        "max_deg": 100.0,
+        "max_speed_dps": 60.0,
+        "drive": {
+          "motor": "NEMA 17 stepper (42\u00d748 mm)",
+          "torque_nm": 0.5,
+          "rpm": 600,
+          "mass_kg": 0.36,
+          "diameter_mm": 42.0,
+          "length_mm": 48.0,
+          "gearbox": "Cycloidal 19:1 (printed)",
+          "ratio": 19.0,
+          "efficiency": 0.8,
+          "gear_mass_kg": 0.2
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "tube",
+      "name": "Upper arm",
+      "length_mm": 200.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 40.0,
+      "shape": "square",
+      "mass_kg": 0.3
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "Elbow",
+        "motion": "bend",
+        "rest_deg": 60.0,
+        "min_deg": -150.0,
+        "max_deg": 150.0,
+        "max_speed_dps": 90.0,
+        "drive": {
+          "motor": "NEMA 17 stepper (42\u00d748 mm)",
+          "torque_nm": 0.5,
+          "rpm": 600,
+          "mass_kg": 0.36,
+          "diameter_mm": 42.0,
+          "length_mm": 48.0,
+          "gearbox": "Cycloidal 19:1 (printed)",
+          "ratio": 19.0,
+          "efficiency": 0.8,
+          "gear_mass_kg": 0.2
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "tube",
+      "name": "Forearm",
+      "length_mm": 180.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 32.0,
+      "shape": "square",
+      "mass_kg": 0.2
+    }
+  ],
+  "tools": [
+    {
+      "name": "No tool (flange)",
+      "kind": "none",
+      "tcp_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": 0.0
+    },
+    {
+      "name": "Claw gripper",
+      "kind": "claw",
+      "tcp_mm": [
+        0.0,
+        0.0,
+        80.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": 0.15
+    }
+  ],
+  "active_tool": 1,
+  "home_deg": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "calibration": {
+    "direction": [
+      1,
+      1,
+      1
+    ],
+    "offset_deg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

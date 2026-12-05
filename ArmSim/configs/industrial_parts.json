@@ -1,0 +1,327 @@
+{
+  "format": "armsim-robot-v2",
+  "name": "Industrial arm (parts)",
+  "style": "Industrial 6-axis (parts)",
+  "units": "mm and degrees",
+  "model": "parts",
+  "structure": "custom",
+  "segment_lengths_mm": null,
+  "mount": {
+    "xyz_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rpy_deg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "appearance": {
+    "shape": "round",
+    "joint_style": "housing",
+    "link_color": "#eef0f5",
+    "joint_color": "#f08c2a",
+    "base_color": "#4a505a",
+    "thickness_scale": 1.0
+  },
+  "joints": [],
+  "parts": [
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "J1 Base",
+        "motion": "twist",
+        "rest_deg": 0.0,
+        "min_deg": -170.0,
+        "max_deg": 170.0,
+        "max_speed_dps": 60.0,
+        "drive": {
+          "motor": "NEMA 23 stepper (57\u00d756 mm)",
+          "torque_nm": 1.26,
+          "rpm": 500,
+          "mass_kg": 0.7,
+          "diameter_mm": 57.0,
+          "length_mm": 56.0,
+          "gearbox": "Cycloidal 19:1 (printed)",
+          "ratio": 19.0,
+          "efficiency": 0.8,
+          "gear_mass_kg": 0.2
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "tube",
+      "name": "Base column",
+      "length_mm": 169.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 80.0,
+      "shape": "auto",
+      "mass_kg": 0.6
+    },
+    {
+      "kind": "offset",
+      "name": "Shoulder offset",
+      "length_mm": 0.0,
+      "dx_mm": 64.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 70.0,
+      "shape": "auto",
+      "mass_kg": 0.2
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "J2 Shoulder",
+        "motion": "bend",
+        "rest_deg": 0.0,
+        "min_deg": -90.0,
+        "max_deg": 110.0,
+        "max_speed_dps": 50.0,
+        "drive": {
+          "motor": "NEMA 23 stepper (57\u00d776 mm)",
+          "torque_nm": 1.9,
+          "rpm": 500,
+          "mass_kg": 1.0,
+          "diameter_mm": 57.0,
+          "length_mm": 76.0,
+          "gearbox": "Cycloidal 30:1",
+          "ratio": 30.0,
+          "efficiency": 0.8,
+          "gear_mass_kg": 0.25
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "tube",
+      "name": "Upper arm",
+      "length_mm": 305.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 70.0,
+      "shape": "auto",
+      "mass_kg": 0.8
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "J3 Elbow",
+        "motion": "bend",
+        "rest_deg": 90.0,
+        "min_deg": -140.0,
+        "max_deg": 80.0,
+        "max_speed_dps": 60.0,
+        "drive": {
+          "motor": "NEMA 17 stepper (42\u00d748 mm)",
+          "torque_nm": 0.5,
+          "rpm": 600,
+          "mass_kg": 0.36,
+          "diameter_mm": 42.0,
+          "length_mm": 48.0,
+          "gearbox": "Cycloidal 19:1 (printed)",
+          "ratio": 19.0,
+          "efficiency": 0.8,
+          "gear_mass_kg": 0.2
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "J4 Forearm roll",
+        "motion": "twist",
+        "rest_deg": 0.0,
+        "min_deg": -170.0,
+        "max_deg": 170.0,
+        "max_speed_dps": 90.0,
+        "drive": {
+          "motor": "NEMA 17 stepper (42\u00d748 mm)",
+          "torque_nm": 0.5,
+          "rpm": 600,
+          "mass_kg": 0.36,
+          "diameter_mm": 42.0,
+          "length_mm": 48.0,
+          "gearbox": "Planetary 5:1",
+          "ratio": 5.0,
+          "efficiency": 0.9,
+          "gear_mass_kg": 0.15
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "tube",
+      "name": "Forearm",
+      "length_mm": 222.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 55.0,
+      "shape": "auto",
+      "mass_kg": 0.5
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "J5 Wrist pitch",
+        "motion": "bend",
+        "rest_deg": 0.0,
+        "min_deg": -115.0,
+        "max_deg": 115.0,
+        "max_speed_dps": 90.0,
+        "drive": {
+          "motor": "NEMA 17 stepper (42\u00d748 mm)",
+          "torque_nm": 0.5,
+          "rpm": 600,
+          "mass_kg": 0.36,
+          "diameter_mm": 42.0,
+          "length_mm": 48.0,
+          "gearbox": "Cycloidal 19:1 (printed)",
+          "ratio": 19.0,
+          "efficiency": 0.8,
+          "gear_mass_kg": 0.2
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "J6 Wrist roll",
+        "motion": "twist",
+        "rest_deg": 0.0,
+        "min_deg": -180.0,
+        "max_deg": 180.0,
+        "max_speed_dps": 120.0,
+        "drive": {
+          "motor": "NEMA 14 stepper (35\u00d742 mm)",
+          "torque_nm": 0.28,
+          "rpm": 600,
+          "mass_kg": 0.25,
+          "diameter_mm": 35.0,
+          "length_mm": 42.0,
+          "gearbox": "Planetary 5:1",
+          "ratio": 5.0,
+          "efficiency": 0.9,
+          "gear_mass_kg": 0.15
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "tube",
+      "name": "Flange",
+      "length_mm": 36.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 45.0,
+      "shape": "auto",
+      "mass_kg": 0.1
+    }
+  ],
+  "tools": [
+    {
+      "name": "No tool (flange)",
+      "kind": "none",
+      "tcp_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": 0.0
+    },
+    {
+      "name": "Claw gripper",
+      "kind": "claw",
+      "tcp_mm": [
+        0.0,
+        0.0,
+        110.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": 0.25
+    },
+    {
+      "name": "Bionic hand",
+      "kind": "hand",
+      "tcp_mm": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": 0.5
+    }
+  ],
+  "active_tool": 1,
+  "home_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "calibration": {
+    "direction": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "offset_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

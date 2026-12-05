@@ -1,0 +1,267 @@
+{
+  "format": "armsim-robot-v2",
+  "name": "SCARA-style arm",
+  "style": "SCARA-style",
+  "units": "mm and degrees",
+  "model": "parts",
+  "structure": "custom",
+  "segment_lengths_mm": null,
+  "mount": {
+    "xyz_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rpy_deg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "appearance": {
+    "shape": "round",
+    "joint_style": "housing",
+    "link_color": "#d9dde4",
+    "joint_color": "#3b82f6",
+    "base_color": "#2b2f36",
+    "thickness_scale": 1.0
+  },
+  "joints": [],
+  "parts": [
+    {
+      "kind": "tube",
+      "name": "Column",
+      "length_mm": 250.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 80.0,
+      "shape": "auto",
+      "mass_kg": 0.8
+    },
+    {
+      "kind": "bend",
+      "name": "Top bracket",
+      "length_mm": 40.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 90.0,
+      "bend_axis": "y",
+      "length2_mm": 40.0,
+      "diameter_mm": 70.0,
+      "shape": "auto",
+      "mass_kg": 0.15
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "Shoulder swing",
+        "motion": "swing",
+        "rest_deg": 0.0,
+        "min_deg": -140.0,
+        "max_deg": 140.0,
+        "max_speed_dps": 90.0,
+        "drive": {
+          "motor": "NEMA 23 stepper (57\u00d756 mm)",
+          "torque_nm": 1.26,
+          "rpm": 500,
+          "mass_kg": 0.7,
+          "diameter_mm": 57.0,
+          "length_mm": 56.0,
+          "gearbox": "Cycloidal 19:1 (printed)",
+          "ratio": 19.0,
+          "efficiency": 0.8,
+          "gear_mass_kg": 0.2
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "tube",
+      "name": "Arm 1",
+      "length_mm": 220.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 60.0,
+      "shape": "square",
+      "mass_kg": 0.5
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "Elbow swing",
+        "motion": "swing",
+        "rest_deg": 0.0,
+        "min_deg": -150.0,
+        "max_deg": 150.0,
+        "max_speed_dps": 90.0,
+        "drive": {
+          "motor": "NEMA 17 stepper (42\u00d748 mm)",
+          "torque_nm": 0.5,
+          "rpm": 600,
+          "mass_kg": 0.36,
+          "diameter_mm": 42.0,
+          "length_mm": 48.0,
+          "gearbox": "Cycloidal 19:1 (printed)",
+          "ratio": 19.0,
+          "efficiency": 0.8,
+          "gear_mass_kg": 0.2
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "tube",
+      "name": "Arm 2",
+      "length_mm": 180.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 50.0,
+      "shape": "square",
+      "mass_kg": 0.35
+    },
+    {
+      "kind": "bend",
+      "name": "Wrist bracket",
+      "length_mm": 30.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 90.0,
+      "bend_axis": "y",
+      "length2_mm": 30.0,
+      "diameter_mm": 45.0,
+      "shape": "auto",
+      "mass_kg": 0.08
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "Wrist tilt",
+        "motion": "bend",
+        "rest_deg": 0.0,
+        "min_deg": -45.0,
+        "max_deg": 45.0,
+        "max_speed_dps": 90.0,
+        "drive": {
+          "motor": "NEMA 14 stepper (35\u00d742 mm)",
+          "torque_nm": 0.28,
+          "rpm": 600,
+          "mass_kg": 0.25,
+          "diameter_mm": 35.0,
+          "length_mm": 42.0,
+          "gearbox": "Planetary 10:1",
+          "ratio": 10.0,
+          "efficiency": 0.85,
+          "gear_mass_kg": 0.2
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "joint",
+      "name": "",
+      "joint": {
+        "name": "Wrist spin",
+        "motion": "twist",
+        "rest_deg": 0.0,
+        "min_deg": -180.0,
+        "max_deg": 180.0,
+        "max_speed_dps": 180.0,
+        "drive": {
+          "motor": "NEMA 11 stepper (28\u00d745 mm)",
+          "torque_nm": 0.1,
+          "rpm": 600,
+          "mass_kg": 0.2,
+          "diameter_mm": 28.0,
+          "length_mm": 45.0,
+          "gearbox": "Planetary 5:1",
+          "ratio": 5.0,
+          "efficiency": 0.9,
+          "gear_mass_kg": 0.15
+        }
+      },
+      "housing_diameter_mm": 0.0,
+      "housing_length_mm": 0.0
+    },
+    {
+      "kind": "tube",
+      "name": "Quill",
+      "length_mm": 60.0,
+      "dx_mm": 0.0,
+      "dy_mm": 0.0,
+      "bend_deg": 0.0,
+      "bend_axis": "y",
+      "length2_mm": 0.0,
+      "diameter_mm": 30.0,
+      "shape": "auto",
+      "mass_kg": 0.05
+    }
+  ],
+  "tools": [
+    {
+      "name": "No tool (flange)",
+      "kind": "none",
+      "tcp_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": 0.0
+    },
+    {
+      "name": "Claw gripper",
+      "kind": "claw",
+      "tcp_mm": [
+        0.0,
+        0.0,
+        80.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": 0.15
+    }
+  ],
+  "active_tool": 1,
+  "home_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "calibration": {
+    "direction": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "offset_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

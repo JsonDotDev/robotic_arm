@@ -1,0 +1,257 @@
+{
+  "format": "armsim-robot-v2",
+  "name": "Desktop arm (PAROL6-sized)",
+  "style": "Desktop 6-axis (classic)",
+  "units": "mm and degrees",
+  "model": "dh",
+  "structure": "spherical_wrist",
+  "segment_lengths_mm": {
+    "base_height": 110,
+    "shoulder_offset": 23.4,
+    "upper_arm": 180,
+    "elbow_offset": -42,
+    "forearm": 176.4,
+    "wrist_to_flange": 45
+  },
+  "mount": {
+    "xyz_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rpy_deg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "appearance": {
+    "shape": "round",
+    "joint_style": "housing",
+    "link_color": "#eef0f5",
+    "joint_color": "#f08c2a",
+    "base_color": "#4a505a",
+    "thickness_scale": 1.0
+  },
+  "joints": [
+    {
+      "name": "J1 Base",
+      "a_mm": 23.4,
+      "alpha_deg": -90.0,
+      "d_mm": 110.0,
+      "theta_offset_deg": 0.0,
+      "min_deg": -170.0,
+      "max_deg": 170.0,
+      "max_speed_dps": 60.0,
+      "link_mass_kg": 0.05,
+      "thickness_mm": 0.0,
+      "drive": {
+        "motor": "NEMA 17 stepper (42\u00d748 mm)",
+        "torque_nm": 0.5,
+        "rpm": 600,
+        "mass_kg": 0.36,
+        "diameter_mm": 42.0,
+        "length_mm": 48.0,
+        "gearbox": "Planetary 10:1",
+        "ratio": 10.0,
+        "efficiency": 0.85,
+        "gear_mass_kg": 0.2
+      }
+    },
+    {
+      "name": "J2 Shoulder",
+      "a_mm": 180.0,
+      "alpha_deg": 0.0,
+      "d_mm": 0.0,
+      "theta_offset_deg": -90.0,
+      "min_deg": -90.0,
+      "max_deg": 110.0,
+      "max_speed_dps": 50.0,
+      "link_mass_kg": 0.05,
+      "thickness_mm": 0.0,
+      "drive": {
+        "motor": "NEMA 17 stepper (42\u00d748 mm)",
+        "torque_nm": 0.5,
+        "rpm": 600,
+        "mass_kg": 0.36,
+        "diameter_mm": 42.0,
+        "length_mm": 48.0,
+        "gearbox": "Cycloidal 30:1",
+        "ratio": 30.0,
+        "efficiency": 0.8,
+        "gear_mass_kg": 0.25
+      }
+    },
+    {
+      "name": "J3 Elbow",
+      "a_mm": -42.0,
+      "alpha_deg": -90.0,
+      "d_mm": 0.0,
+      "theta_offset_deg": 0.0,
+      "min_deg": -140.0,
+      "max_deg": 80.0,
+      "max_speed_dps": 60.0,
+      "link_mass_kg": 0.05,
+      "thickness_mm": 0.0,
+      "drive": {
+        "motor": "NEMA 17 stepper (42\u00d748 mm)",
+        "torque_nm": 0.5,
+        "rpm": 600,
+        "mass_kg": 0.36,
+        "diameter_mm": 42.0,
+        "length_mm": 48.0,
+        "gearbox": "Cycloidal 19:1 (printed)",
+        "ratio": 19.0,
+        "efficiency": 0.8,
+        "gear_mass_kg": 0.2
+      }
+    },
+    {
+      "name": "J4 Forearm roll",
+      "a_mm": 0.0,
+      "alpha_deg": 90.0,
+      "d_mm": 176.4,
+      "theta_offset_deg": 0.0,
+      "min_deg": -170.0,
+      "max_deg": 170.0,
+      "max_speed_dps": 90.0,
+      "link_mass_kg": 0.05,
+      "thickness_mm": 0.0,
+      "drive": {
+        "motor": "NEMA 14 stepper (35\u00d742 mm)",
+        "torque_nm": 0.28,
+        "rpm": 600,
+        "mass_kg": 0.25,
+        "diameter_mm": 35.0,
+        "length_mm": 42.0,
+        "gearbox": "Planetary 5:1",
+        "ratio": 5.0,
+        "efficiency": 0.9,
+        "gear_mass_kg": 0.15
+      }
+    },
+    {
+      "name": "J5 Wrist pitch",
+      "a_mm": 0.0,
+      "alpha_deg": -90.0,
+      "d_mm": 0.0,
+      "theta_offset_deg": 0.0,
+      "min_deg": -115.0,
+      "max_deg": 115.0,
+      "max_speed_dps": 90.0,
+      "link_mass_kg": 0.05,
+      "thickness_mm": 0.0,
+      "drive": {
+        "motor": "NEMA 14 stepper (35\u00d742 mm)",
+        "torque_nm": 0.28,
+        "rpm": 600,
+        "mass_kg": 0.25,
+        "diameter_mm": 35.0,
+        "length_mm": 42.0,
+        "gearbox": "Planetary 10:1",
+        "ratio": 10.0,
+        "efficiency": 0.85,
+        "gear_mass_kg": 0.2
+      }
+    },
+    {
+      "name": "J6 Wrist roll",
+      "a_mm": 0.0,
+      "alpha_deg": 0.0,
+      "d_mm": 45.0,
+      "theta_offset_deg": 0.0,
+      "min_deg": -180.0,
+      "max_deg": 180.0,
+      "max_speed_dps": 120.0,
+      "link_mass_kg": 0.05,
+      "thickness_mm": 0.0,
+      "drive": {
+        "motor": "NEMA 11 stepper (28\u00d745 mm)",
+        "torque_nm": 0.1,
+        "rpm": 600,
+        "mass_kg": 0.2,
+        "diameter_mm": 28.0,
+        "length_mm": 45.0,
+        "gearbox": "Planetary 5:1",
+        "ratio": 5.0,
+        "efficiency": 0.9,
+        "gear_mass_kg": 0.15
+      }
+    }
+  ],
+  "parts": null,
+  "tools": [
+    {
+      "name": "No tool (flange)",
+      "kind": "none",
+      "tcp_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": 0.0
+    },
+    {
+      "name": "Claw gripper",
+      "kind": "claw",
+      "tcp_mm": [
+        0.0,
+        0.0,
+        110.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": 0.25
+    },
+    {
+      "name": "Bionic hand",
+      "kind": "hand",
+      "tcp_mm": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "rpy_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass_kg": 0.5
+    }
+  ],
+  "active_tool": 1,
+  "home_deg": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "calibration": {
+    "direction": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "offset_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}
